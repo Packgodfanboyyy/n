@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Link this headset"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/hostEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Headset IP (127.0.0.1 when run on the headset)"
+            android:inputType="text"
+            android:text="127.0.0.1" />
+
+        <EditText
+            android:id="@+id/connectPortEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Headset port (ADB connect port)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/pairPortEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pairing port"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/pairCodeEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Pairing code (6 digits)"
+            android:inputType="numberPassword"
+            android:maxLength="6" />
+
+        <EditText
+            android:id="@+id/linkKeyEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Link key from the website"
+            android:inputType="textCapCharacters" />
+
+        <Button
+            android:id="@+id/linkButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Link" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="idle" />
+
+    </LinearLayout>
+</ScrollView>
